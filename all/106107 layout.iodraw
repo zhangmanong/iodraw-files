@@ -139,8 +139,13 @@
         <mxCell id="ZzcCUEDoYDXgrYvotx_w-25" value="" style="line;strokeWidth=2;direction=south;html=1;" vertex="1" parent="1">
           <mxGeometry x="410" y="550" width="10" height="160" as="geometry" />
         </mxCell>
+        <mxCell id="ZzcCUEDoYDXgrYvotx_w-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ZzcCUEDoYDXgrYvotx_w-26">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="590" y="940" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="ZzcCUEDoYDXgrYvotx_w-26" value="" style="line;strokeWidth=2;direction=south;html=1;" vertex="1" parent="1">
-          <mxGeometry x="390" y="960" width="10" height="160" as="geometry" />
+          <mxGeometry x="390" y="980" width="10" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
