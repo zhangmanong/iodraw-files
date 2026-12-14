@@ -76,11 +76,11 @@
         <mxCell id="ZzcCUEDoYDXgrYvotx_w-2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#99FFCC;" vertex="1" parent="1">
           <mxGeometry x="60" y="340" width="140" height="200" as="geometry" />
         </mxCell>
-        <mxCell id="ZzcCUEDoYDXgrYvotx_w-3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#99FFCC;" vertex="1" parent="1">
+        <mxCell id="ZzcCUEDoYDXgrYvotx_w-3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#00FF00;" vertex="1" parent="1">
           <mxGeometry x="60" y="540" width="140" height="220" as="geometry" />
         </mxCell>
         <mxCell id="ZzcCUEDoYDXgrYvotx_w-4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF1736;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" parent="1">
-          <mxGeometry x="120" y="762" width="54" height="20" as="geometry" />
+          <mxGeometry x="116" y="765" width="84" height="20" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
