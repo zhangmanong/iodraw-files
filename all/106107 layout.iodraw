@@ -119,7 +119,7 @@
           <mxGeometry x="250" y="570" width="20" height="20" as="geometry" />
         </mxCell>
         <mxCell id="ZzcCUEDoYDXgrYvotx_w-18" value="" style="shape=sumEllipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;backgroundOutline=1;" vertex="1" parent="1">
-          <mxGeometry x="530" y="250" width="80" height="80" as="geometry" />
+          <mxGeometry x="260" y="557" width="80" height="80" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
