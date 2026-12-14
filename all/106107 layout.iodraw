@@ -20,7 +20,7 @@
           <mxGeometry x="510" y="60" width="80" height="120" as="geometry" />
         </mxCell>
         <mxCell id="HxZCnatXNWqYJqmOQYaI-6" value="AE/EUT cabinet" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CCCCCC;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" parent="1" vertex="1">
-          <mxGeometry x="664" y="96" width="50" height="70" as="geometry" />
+          <mxGeometry x="660" y="96" width="54" height="74" as="geometry" />
         </mxCell>
         <mxCell id="HxZCnatXNWqYJqmOQYaI-7" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF1736;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" parent="1" vertex="1">
           <mxGeometry x="660" y="76" width="54" height="20" as="geometry" />
