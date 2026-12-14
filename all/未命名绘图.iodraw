@@ -130,9 +130,6 @@
         <mxCell id="48ef80bc37b76060-127" value="" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeWidth=1;shape=mxgraph.floorplan.wallCorner;fillColor=#000000;rounded=0;shadow=0;comic=0;fontFamily=Verdana;fontSize=12;direction=east;" parent="1" vertex="1">
           <mxGeometry x="393" y="243" width="100" height="385" as="geometry" />
         </mxCell>
-        <mxCell id="48ef80bc37b76060-128" value="" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeWidth=1;shape=mxgraph.floorplan.wallU;fillColor=#000000;rounded=0;shadow=0;comic=0;fontFamily=Verdana;fontSize=12;rotation=90;direction=east;" parent="1" vertex="1">
-          <mxGeometry x="1021" y="-380" width="1210" height="2456" as="geometry" />
-        </mxCell>
         <mxCell id="48ef80bc37b76060-130" value="" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeWidth=1;shape=mxgraph.floorplan.wallU;fillColor=#000000;rounded=0;shadow=0;comic=0;fontFamily=Verdana;fontSize=12;rotation=90;direction=east;" parent="1" vertex="1">
           <mxGeometry x="789" y="702" width="481" height="335" as="geometry" />
         </mxCell>
@@ -963,9 +960,6 @@
         </mxCell>
         <mxCell id="48ef80bc37b76060-400" value="" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeWidth=1;shape=mxgraph.floorplan.wall;fillColor=#000000;direction=south;rounded=0;shadow=0;comic=0;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1">
           <mxGeometry x="2321" y="1020" width="10" height="13" as="geometry" />
-        </mxCell>
-        <mxCell id="4fd38086c27adbb9-1" value="" style="line;strokeWidth=4;html=1;perimeter=backbonePerimeter;points=[];outlineConnect=0;rounded=1;shadow=0;comic=0;fillColor=none;fontFamily=Verdana;fontSize=28;fontColor=#6881B3;align=center;strokeColor=#0066CC;direction=east;" parent="1" vertex="1">
-          <mxGeometry x="410" y="253" width="2430" height="10" as="geometry" />
         </mxCell>
         <mxCell id="4fd38086c27adbb9-3" value="" style="line;strokeWidth=4;direction=south;html=1;rounded=1;shadow=0;comic=0;labelBackgroundColor=#ffffff;fillColor=none;fontFamily=Verdana;fontSize=28;fontColor=#6881B3;strokeColor=#0066CC;" parent="1" vertex="1">
           <mxGeometry x="407" y="260" width="10" height="1171" as="geometry" />
