@@ -118,8 +118,8 @@
         <mxCell id="ZzcCUEDoYDXgrYvotx_w-16" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF1736;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" parent="1">
           <mxGeometry x="250" y="570" width="20" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="ZzcCUEDoYDXgrYvotx_w-18" value="" style="shape=sumEllipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;backgroundOutline=1;" vertex="1" parent="1">
-          <mxGeometry x="260" y="557" width="80" height="80" as="geometry" />
+        <mxCell id="ZzcCUEDoYDXgrYvotx_w-18" value="" style="shape=sumEllipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#da1616;" vertex="1" parent="1">
+          <mxGeometry x="250" y="566.5" width="30" height="27" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
