@@ -55,7 +55,7 @@
         <mxCell id="HxZCnatXNWqYJqmOQYaI-16" value="" style="endArrow=none;html=1;rounded=0;strokeWidth=9;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="60" y="250" as="sourcePoint" />
-            <mxPoint x="430" y="250" as="targetPoint" />
+            <mxPoint x="160" y="250" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
