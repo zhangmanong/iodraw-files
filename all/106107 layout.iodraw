@@ -97,6 +97,9 @@
         <mxCell id="ZzcCUEDoYDXgrYvotx_w-9" value="货架" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" parent="1">
           <mxGeometry x="830" y="46" width="80" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="ZzcCUEDoYDXgrYvotx_w-10" value="柜子" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" parent="1">
+          <mxGeometry x="714" y="46" width="40" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
