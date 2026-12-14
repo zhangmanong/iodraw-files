@@ -106,7 +106,7 @@
         <mxCell id="ZzcCUEDoYDXgrYvotx_w-12" value="货架" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" parent="1">
           <mxGeometry x="140" y="785" width="60" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="ZzcCUEDoYDXgrYvotx_w-13" value="空调" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" parent="1">
+        <mxCell id="ZzcCUEDoYDXgrYvotx_w-13" value="空调" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#99CCFF;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" parent="1">
           <mxGeometry x="60" y="550" width="50" height="20" as="geometry" />
         </mxCell>
         <mxCell id="ZzcCUEDoYDXgrYvotx_w-14" value="16mm以上线架" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#999999;" vertex="1" parent="1">
