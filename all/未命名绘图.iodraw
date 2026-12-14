@@ -52,7 +52,7 @@
             <mxPoint x="790" y="440" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="HxZCnatXNWqYJqmOQYaI-16" value="" style="endArrow=none;html=1;rounded=0;strokeWidth=9;" edge="1" parent="1">
+        <mxCell id="HxZCnatXNWqYJqmOQYaI-16" value="" style="endArrow=none;html=1;rounded=0;strokeWidth=9;entryX=0;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="HxZCnatXNWqYJqmOQYaI-24">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="60" y="250" as="sourcePoint" />
             <mxPoint x="190" y="250" as="targetPoint" />
@@ -71,7 +71,7 @@
           <mxGeometry x="269" y="255" width="40" height="30" as="geometry" />
         </mxCell>
         <mxCell id="HxZCnatXNWqYJqmOQYaI-24" value="" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/png,iVBORw0KGgoAAAANSUhEUgAAACIAAAAlCAIAAACoIKwtAAAC9ElEQVR4AbyXS0gyURSA/4ReRFS0iSiiKKJN0ItaJbVtERFFEfSA6B20aF/UIlr0oFoFtYiKoiAIgggCcaH4RMWFuBAUcaEuXLhQfPz/FyMJ+gtlcxsO471n7j3fnDPnnBkVf3/lUPwRf+DIb2AuLy/TmFAo9PDw8Pr6qtVqvV6vXE4mEomdnZ0UpqSkpKqqamJi4vDwcGNjo6Ojo66ubnx8/OTkxGg0xmKxvKkvLy81NTUpTDQaJYLJZPLt7U2n0/n9fpVKNTQ0ZLfbZ2dnuYOpqSmz2ZwH7PT0dH19PYXJ2F9QUNDc3DwzM3N+fg7J7Xbj3/DwsFKpfH5+5m4y1ueaBgIBvV4/Njb2f0zGturq6s3NTZfLtbS0RKBbW1uvr6/xPmNZ9pSAd3V1FRcXfwkj7S8sLJycnDQYDBcXF/v7+6Ojo8FgULqU6wymu7ubq9/AsBohnv39/cAaGxvb29vJTJS5hGU9PT1c/TaGPQiZeXBwcHNzs7CwsLKyEolEUGaLz+draGhAnyeGncjAwIDNZsPWyMgIuYomQ0if3t5eAvAjDEYrKysp6tLSUoosu7wAsAb5KQYTpMbd3R1ZToLE43E0n9LW1sbjISdlwGC0qKjo8fExHA5PT0/TXdBIQl1TOozlwWCI4nh6evJ4PMfHx0wloail3iEbBrs8oaurq729PafTyRQhmwkaAzkxmGtqatra2pqbm5NCB4ZmI9uzAfApq6urCoWCjomGEq6oqFCr1TJ7g2kYvMd2d3fpgST02toaSPkxkFpaWhYXF4+OjhiTe+/v70IwWF9eXqYVkeLl5eXz8/OiMPX19Uql8vb2FuT29rYoDNbJhbOzM9KsrKxMIGZwcJDOrdFoQArEkHIU0P39vVgM1vv6+kwmEwOB3mC9s7PTYrHQEcRiaAG1tbUOh0MsBof4suHDQ0E/QJgLEqvVygelcG+IGA58/L/hR7QI90ZyII3hCfGilbSyn9MYmg+9QXaAZPAj06SR0PM/AAAA//9kpkimAAAABklEQVQDADKOjAMJ1OszAAAAAElFTkSuQmCC;" vertex="1" parent="1">
-          <mxGeometry x="220" y="203" width="43.19" height="47" as="geometry" />
+          <mxGeometry x="206.81" y="203" width="43.19" height="47" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
