@@ -19,11 +19,11 @@
         <mxCell id="HxZCnatXNWqYJqmOQYaI-5" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;" vertex="1" parent="1">
           <mxGeometry x="510" y="60" width="80" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="HxZCnatXNWqYJqmOQYaI-6" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;" vertex="1" parent="1">
+        <mxCell id="HxZCnatXNWqYJqmOQYaI-6" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="1">
           <mxGeometry x="660" y="90" width="50" height="70" as="geometry" />
         </mxCell>
-        <mxCell id="HxZCnatXNWqYJqmOQYaI-7" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;" vertex="1" parent="1">
-          <mxGeometry x="720" y="80" width="50" height="70" as="geometry" />
+        <mxCell id="HxZCnatXNWqYJqmOQYaI-7" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="660" y="70" width="50" height="20" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
