@@ -121,7 +121,7 @@
         <mxCell id="ZzcCUEDoYDXgrYvotx_w-18" value="" style="shape=sumEllipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#da1616;" vertex="1" parent="1">
           <mxGeometry x="250" y="566.5" width="30" height="27" as="geometry" />
         </mxCell>
-        <mxCell id="ZzcCUEDoYDXgrYvotx_w-19" value="MOTOR" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF9999;" vertex="1" parent="1">
+        <mxCell id="ZzcCUEDoYDXgrYvotx_w-19" value="other Department" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF9999;" vertex="1" parent="1">
           <mxGeometry x="50" y="870" width="80" height="75" as="geometry" />
         </mxCell>
       </root>
