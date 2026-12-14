@@ -127,6 +127,9 @@
         <mxCell id="ZzcCUEDoYDXgrYvotx_w-20" value="Test zone" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#00FF00;" vertex="1" parent="1">
           <mxGeometry x="50" y="960" width="80" height="75" as="geometry" />
         </mxCell>
+        <mxCell id="ZzcCUEDoYDXgrYvotx_w-21" value="静音房" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#99CCFF;" vertex="1" parent="1">
+          <mxGeometry x="50" y="1050" width="180" height="120" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
