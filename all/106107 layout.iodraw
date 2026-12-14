@@ -25,7 +25,7 @@
         <mxCell id="HxZCnatXNWqYJqmOQYaI-7" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF1736;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" parent="1" vertex="1">
           <mxGeometry x="660" y="76" width="54" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="HxZCnatXNWqYJqmOQYaI-8" value="EUT cabinet" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" parent="1" vertex="1">
+        <mxCell id="HxZCnatXNWqYJqmOQYaI-8" value="EUT cabinet" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CCCCCC;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" parent="1" vertex="1">
           <mxGeometry x="760" y="510" width="110" height="30" as="geometry" />
         </mxCell>
         <mxCell id="HxZCnatXNWqYJqmOQYaI-9" value="货架" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" parent="1" vertex="1">
