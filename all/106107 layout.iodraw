@@ -73,7 +73,7 @@
         <mxCell id="HxZCnatXNWqYJqmOQYaI-24" value="" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/png,iVBORw0KGgoAAAANSUhEUgAAACIAAAAlCAIAAACoIKwtAAAC9ElEQVR4AbyXS0gyURSA/4ReRFS0iSiiKKJN0ItaJbVtERFFEfSA6B20aF/UIlr0oFoFtYiKoiAIgggCcaH4RMWFuBAUcaEuXLhQfPz/FyMJ+gtlcxsO471n7j3fnDPnnBkVf3/lUPwRf+DIb2AuLy/TmFAo9PDw8Pr6qtVqvV6vXE4mEomdnZ0UpqSkpKqqamJi4vDwcGNjo6Ojo66ubnx8/OTkxGg0xmKxvKkvLy81NTUpTDQaJYLJZPLt7U2n0/n9fpVKNTQ0ZLfbZ2dnuYOpqSmz2ZwH7PT0dH19PYXJ2F9QUNDc3DwzM3N+fg7J7Xbj3/DwsFKpfH5+5m4y1ueaBgIBvV4/Njb2f0zGturq6s3NTZfLtbS0RKBbW1uvr6/xPmNZ9pSAd3V1FRcXfwkj7S8sLJycnDQYDBcXF/v7+6Ojo8FgULqU6wymu7ubq9/AsBohnv39/cAaGxvb29vJTJS5hGU9PT1c/TaGPQiZeXBwcHNzs7CwsLKyEolEUGaLz+draGhAnyeGncjAwIDNZsPWyMgIuYomQ0if3t5eAvAjDEYrKysp6tLSUoosu7wAsAb5KQYTpMbd3R1ZToLE43E0n9LW1sbjISdlwGC0qKjo8fExHA5PT0/TXdBIQl1TOozlwWCI4nh6evJ4PMfHx0wloail3iEbBrs8oaurq729PafTyRQhmwkaAzkxmGtqatra2pqbm5NCB4ZmI9uzAfApq6urCoWCjomGEq6oqFCr1TJ7g2kYvMd2d3fpgST02toaSPkxkFpaWhYXF4+OjhiTe+/v70IwWF9eXqYVkeLl5eXz8/OiMPX19Uql8vb2FuT29rYoDNbJhbOzM9KsrKxMIGZwcJDOrdFoQArEkHIU0P39vVgM1vv6+kwmEwOB3mC9s7PTYrHQEcRiaAG1tbUOh0MsBof4suHDQ0E/QJgLEqvVygelcG+IGA58/L/hR7QI90ZyII3hCfGilbSyn9MYmg+9QXaAZPAj06SR0PM/AAAA//9kpkimAAAABklEQVQDADKOjAMJ1OszAAAAAElFTkSuQmCC;" parent="1" vertex="1">
           <mxGeometry x="225.81" y="203" width="43.19" height="47" as="geometry" />
         </mxCell>
-        <mxCell id="ZzcCUEDoYDXgrYvotx_w-2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#99FFCC;" vertex="1" parent="1">
+        <mxCell id="ZzcCUEDoYDXgrYvotx_w-2" value="SPS" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#99FFCC;" vertex="1" parent="1">
           <mxGeometry x="60" y="340" width="140" height="200" as="geometry" />
         </mxCell>
         <mxCell id="ZzcCUEDoYDXgrYvotx_w-3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#00FF00;" vertex="1" parent="1">
@@ -128,7 +128,7 @@
           <mxGeometry x="50" y="960" width="80" height="75" as="geometry" />
         </mxCell>
         <mxCell id="ZzcCUEDoYDXgrYvotx_w-21" value="静音房" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#99CCFF;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1050" width="180" height="120" as="geometry" />
+          <mxGeometry x="50" y="1050" width="80" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
