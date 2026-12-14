@@ -65,9 +65,9 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="HxZCnatXNWqYJqmOQYaI-21" value="货架" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" parent="1">
-          <mxGeometry x="280" y="251" width="140" height="30" as="geometry" />
+          <mxGeometry x="280" y="255" width="140" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="HxZCnatXNWqYJqmOQYaI-22" value="货架" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" parent="1">
+        <mxCell id="HxZCnatXNWqYJqmOQYaI-22" value="柜子" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" parent="1">
           <mxGeometry x="220" y="255" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
