@@ -76,6 +76,9 @@
         <mxCell id="ZzcCUEDoYDXgrYvotx_w-2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#99FFCC;" vertex="1" parent="1">
           <mxGeometry x="60" y="340" width="140" height="200" as="geometry" />
         </mxCell>
+        <mxCell id="ZzcCUEDoYDXgrYvotx_w-3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#99FFCC;" vertex="1" parent="1">
+          <mxGeometry x="60" y="540" width="140" height="200" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
