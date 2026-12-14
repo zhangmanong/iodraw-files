@@ -112,6 +112,9 @@
         <mxCell id="ZzcCUEDoYDXgrYvotx_w-14" value="16mm以上线架" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#999999;" vertex="1" parent="1">
           <mxGeometry x="250" y="745" width="140" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="ZzcCUEDoYDXgrYvotx_w-15" value="16mm以上线架" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#999999;" vertex="1" parent="1">
+          <mxGeometry x="340" y="710" width="50" height="35" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
