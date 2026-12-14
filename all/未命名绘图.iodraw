@@ -31,8 +31,8 @@
         <mxCell id="HxZCnatXNWqYJqmOQYaI-9" value="货架" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" parent="1">
           <mxGeometry x="863" y="510" width="100" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="HxZCnatXNWqYJqmOQYaI-10" value="静音房" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#99CCFF;" vertex="1" parent="1">
-          <mxGeometry x="230" y="660" width="80" height="75" as="geometry" />
+        <mxCell id="HxZCnatXNWqYJqmOQYaI-10" value="MOTOR" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#99CCFF;" vertex="1" parent="1">
+          <mxGeometry x="250" y="660" width="80" height="75" as="geometry" />
         </mxCell>
         <mxCell id="HxZCnatXNWqYJqmOQYaI-11" value="静音房" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#99CCFF;" vertex="1" parent="1">
           <mxGeometry x="250" y="420" width="180" height="120" as="geometry" />
